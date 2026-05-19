@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "KOOS",
+    "slug": "koos-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "koos",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080808",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.koos.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#080808"
+      },
+      "package": "com.koos.app"
+    },
+  }
+}
